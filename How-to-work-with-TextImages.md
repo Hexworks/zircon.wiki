@@ -86,8 +86,10 @@ When you `draw` a [TextImage] onto a [DrawSurface] you also need to supply a [Po
 [shapes]:https://github.com/Hexworks/zircon/wiki/Shapes
 [layers]:https://github.com/Hexworks/zircon/wiki/How-Layers-work
 
+[Position]:https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/Position.kt
 [Shape]:https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/graphics/Shape.kt
 [TextImageBuilder]:https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/builder/TextImageBuilder.kt
+[TextCharacterBuilder]:https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/builder/TextCharacterBuilder.kt
 [TextImage]:https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/graphics/TextImage.kt
 [TextCharacter]:https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/TextCharacter.kt
 [DrawSurface]:https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/behavior/DrawSurface.kt
