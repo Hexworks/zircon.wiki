@@ -68,9 +68,9 @@ public class Playground {
 }
 ```
 
->_Note that in the above example all objects are created by using the corresponding `Builder`s:_
->_ [LayerBuilder], [TextImageBuilder] and [TextCharacterBuilder]. This is a common pattern in Zircon and you should_
->_ use `Builder`s for creating all Zircon objects. Read about [The design philosophy behind Zircon][design-philosophy] for more info._
+> _Note that in the above example all objects are created by using the corresponding `Builder`s: _
+> _ [LayerBuilder], [TextImageBuilder] and [TextCharacterBuilder]. This is a common pattern in Zircon and you should _
+> _ use `Builder`s for creating all Zircon objects. Read about [The design philosophy behind Zircon][design-philosophy] for more info. _
 
 ## How Layers work
 
