@@ -5,9 +5,9 @@
 
 [How Layers work](https://github.com/Hexworks/zircon/wiki/How-Layers-work)
 
-[Working with ColorThemes](https://github.com/Hexworks/zircon/wiki/Working-with-ColorThemes)
-
 [Input handling](https://github.com/Hexworks/zircon/wiki/Input-handling)
+
+[Working with ColorThemes](https://github.com/Hexworks/zircon/wiki/Working-with-ColorThemes)
 
 [Resource handling](https://github.com/Hexworks/zircon/wiki/Resource-Handling)
 
