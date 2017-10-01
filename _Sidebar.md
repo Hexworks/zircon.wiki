@@ -3,7 +3,7 @@
 
 [A primer on Screens](https://github.com/Hexworks/zircon/wiki/A-primer-on-Screens)
 
-[Working with ColorThemes](https://github.com/Hexworks/zircon/wiki/Working-with-color-themes)
+[Working with ColorThemes](https://github.com/Hexworks/zircon/wiki/Working-with-ColorThemes)
 
 [How to work with TextImages](https://github.com/Hexworks/zircon/wiki/How-to-work-with-TextImages)
 
