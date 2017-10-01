@@ -20,6 +20,7 @@
 ---
 ## Release notes
 [2017.2.0](https://github.com/Hexworks/zircon/wiki/2017.2.0-RELEASE)
+
 [2017.1.0](https://github.com/Hexworks/zircon/wiki/2017.1.0-RELEASE)
 
 ---
