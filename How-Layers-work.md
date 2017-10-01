@@ -4,7 +4,7 @@ It can be repositioned relative to its parent while a [TextImage] cannot.
 Both [Layer]s and [TextImage]s are in-memory objects which are drawn only when the underlying [Layerable] object is drawn.
 
 ## Usage
-Both the [Terminal] and the [Screen] interfaces implement [Layerable] so you can add [Layers] on top of both of them.
+Both the [Terminal] and the [Screen] interfaces implement [Layerable] so you can add [Layer]s on top of both of them.
 
 [Layer]s are `push`ed from bottom to top (like a stack) and you can either `pop` a [Layer] (which will remove the last added [Layer])
 or remove one by its reference (like when you use a `Set`):
@@ -70,7 +70,7 @@ public class Playground {
 
 > Note that in the above example all objects are created by using the corresponding `Builder`s: 
 > [LayerBuilder], [TextImageBuilder] and [TextCharacterBuilder]. This is a common pattern in Zircon and you should
-> use `Builder`s for creating all Zircon objects. Read about [The design philosophy behind Zircon] for more info.
+> use `Builder`s for creating all Zircon objects. Read about [The design philosophy behind Zircon][design-philosophy] for more info.
 
 ## How Layers work
 
