@@ -10,7 +10,7 @@
 - [The design philosophy behind Zircon](https://github.com/Hexworks/zircon/wiki/The-design-philosophy-behind-Zircon)
 
 ## Release notes
-- [2017.3.0](https://github.com/Hexworks/zircon/wiki/2017.2.1-RELEASE)
+- [2017.3.0](https://github.com/Hexworks/zircon/wiki/2017.3.0-RELEASE)
 - [2017.2.1](https://github.com/Hexworks/zircon/wiki/2017.2.1-RELEASE)
 - [2017.2.0](https://github.com/Hexworks/zircon/wiki/2017.2.0-RELEASE)
 - [2017.1.0](https://github.com/Hexworks/zircon/wiki/2017.1.0-RELEASE)
