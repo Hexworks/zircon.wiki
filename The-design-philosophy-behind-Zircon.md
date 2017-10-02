@@ -19,3 +19,11 @@ we were able to test most of our classes both in isolation (unit tests) and in i
 By dividing the codebase to an `api` and an `internal` package we can supply you with a robust API which you can
 rely on. You can expect all classes / methods in this package to *not change* nor in signature or expected behavior.
 Check [this talk by Rich Hickey](https://www.youtube.com/watch?v=oyLBGkS5ICk) if you want to learn more.
+
+## Immutability and Functional Programming
+Most components in Zircon which *can be* immutable is immutable. We'll work on this in the future. There are a lot of
+[advantages of immutability](http://www.yegor256.com/2014/06/09/objects-should-be-immutable.html), and you can
+[read about it](https://miles.no/blogg/why-care-about-functional-programming-part-1-immutability) in a [lot of places]
+(https://hackernoon.com/5-benefits-of-immutable-objects-worth-considering-for-your-next-project-f98e7e85b6ac) if
+you are interested. We use Functional Programming where applicable and where it makes sense. We think that in most
+places it will lead to more concise and also more simple code.
