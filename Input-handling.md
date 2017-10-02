@@ -38,7 +38,7 @@ public class Playground {
 Handling [Input]s is as simple as the code snippet above. Peruse the [Input] class if you want to know
 what kind of information they hold.
 
-[Input]:https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/input/Input.kt
+[Input]:https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/input/Input.kt
 [Screen]:https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/screen/Screen.kt
 [InputEmitter]:https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/behavior/InputEmitter.kt
 [Terminal]:https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/terminal/Terminal.kt
