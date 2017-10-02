@@ -21,7 +21,7 @@ rely on. You can expect all classes / methods in this package to *not change* no
 Check [this talk by Rich Hickey](https://www.youtube.com/watch?v=oyLBGkS5ICk) if you want to learn more.
 
 ## Immutability and Functional Programming
-Most components in Zircon which *can be* immutable is immutable. We'll work on this in the future. There are a lot of
+Most components in Zircon which *can be* immutable are immutable. We'll work on this in the future. There are a lot of
 [advantages of immutability](http://www.yegor256.com/2014/06/09/objects-should-be-immutable.html), and you can
 [read about it](https://miles.no/blogg/why-care-about-functional-programming-part-1-immutability) in a 
 [lot of places](https://hackernoon.com/5-benefits-of-immutable-objects-worth-considering-for-your-next-project-f98e7e85b6ac) if
