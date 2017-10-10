@@ -6,6 +6,12 @@ A `*Resource` is usually an `enum` and comes with some `static` methods which he
 
 Zircon handles multiple types of `Font`s. Currently there is support for *physical fonts* (in the form of `.ttf` files), graphic tilesets and CP437 tilesets.
 
+### Physical fonts
+
+### CP437 tilesets
+
+### Graphic tilesets
+
 
 ## REXPaint files
 
