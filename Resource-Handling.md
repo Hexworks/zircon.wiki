@@ -9,9 +9,9 @@ Zircon handles multiple types of `Font`s. Currently there is support for *physic
 
 ## REXPaint files
 
-You can load REXPaint files (`.xp`) using the [RexPaintResource](https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/resource/REXPaintResource.kt).
+You can load REXPaint files (`.xp`) by using [RexPaintResource](https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/resource/REXPaintResource.kt).
 
-Any REXPaint file is supported (even layered ones). You can load your file by calling `REXPaintResource. loadREXFile` like this:
+Any REXPaint file is supported (even layered ones). You can load your file by calling `REXPaintResource.loadREXFile` like this:
 
 ```java
 InputStream is = getClass().getResourceAsStream("/rex_files/cp437_table.xp");
@@ -23,7 +23,9 @@ once you loaded your `.xp` file it can be converted to Zircon `Layer`s by using 
 List<Layer> layers = rex.toLayerList();
 ```
 
-Read more about `Layer`s [here](https://github.com/Hexworks/zircon/wiki/How-Layers-work)
+Read more about `Layer`s [here](https://github.com/Hexworks/zircon/wiki/How-Layers-work).
+
+There is also a complete example which you can try out [here](https://github.com/Hexworks/zircon/blob/master/src/test/java/org/codetome/zircon/examples/RexLoaderExample.java).
 
 ## Color Themes
 
