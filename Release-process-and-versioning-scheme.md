@@ -20,5 +20,7 @@ If you want to use a `SNAPSHOT` release you can use [Jitpack](https://jitpack.io
 
 `SNAPSHOT`s are closely associated with our [project Board](https://github.com/Hexworks/zircon/projects/2): from every completed task which is either an *enhancement* or a *feature* you can expect a `SNAPSHOT` to be created.
 
+Check the [GitHub releases](https://github.com/Hexworks/zircon/releases) page to see which `SNAPSHOT`s are available.
+
 
 
