@@ -6,7 +6,7 @@ Zircon follows a versioning scheme which is reminiscent to JetBrains' versioning
 
 Every release is prefixed with a *year*. After the *year* there is a release number which is monotonous increasing number (e.g. `1, 2, 3, n`). With every *year* this number resets and starts over from `1`.
 
-`p` is a patch release which is either a **bugfix** or a new feature.
+`p` is a patch release which is either a **bugfix** or a new feature. The same rules apply to `p` which apply to `r` (see above).
 
 ## Bugfix releases
 
