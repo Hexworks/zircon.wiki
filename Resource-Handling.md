@@ -28,8 +28,61 @@ PhysicalFontResource.UBUNTU_MONO.toFont(16f, true);
 ```
 
 ### CP437 tilesets
+CP437 tilesets come in the form of transparent `.png` files. You can peruse [CP437TilesetResource](https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/resource/CP437TilesetResource.kt) to check the details. The rules of using CP437 tilesets:
+
+- Your `.png` file has to have a transparent background
+- You are free to use the built-in CP437 fonts as you see fit (they come from the [Dwarf Fortress Tileset Repository](http://dwarffortresswiki.org/Tileset_repository) and from [REXPaint](http://www.gridsagegames.com/rexpaint/)
+- Your `.png` file must be a sprite of 16x16 character images depicting all CP437 tiles
+
+You can use the built in CP437 tilesets by using the `enum` values:
+
+```java
+CP437TilesetResource.WANDERLUST_16X16.toFont();
+```
+
+Loading your own `Font` is also simple, you just have to provide a `width`, a `height`, and an `InputStream` which points to your file:
+
+```java
+CP437TilesetResource.loadCP437Tileset(16, 16, stream);
+```
 
 ### Graphic tilesets
+
+[Graphic tilesets](https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/resource/GraphicTilesetResource.kt) are a bit more complex and they come with their own format (currently a `.zip` file containing your tile files and some metadata). Check how the `NETHACK` tileset example looks like [here](https://github.com/Hexworks/zircon/tree/master/src/main/resources/graphic_tilesets).
+
+You can use the built-in `NETHACK` tileset like this:
+
+```java
+GraphicTilesetResource.NETHACK_16X16.toFont(new PickFirstMetaStrategy());
+```
+
+Or you can load your own `.zip` file by using `GraphicTilesetResource.loadGraphicTileset` like this:
+
+```java
+GraphicTilesetResource.loadGraphicTileset("path/to.zip", new PickFirstMetaStrategy())
+```
+
+What is a `MetadataPickingStrategy` you might ask?
+
+### The Zircon Tileset format
+
+The tileset format which is supported by Zircon is a `.zip` file which **must** contain a `tileinfo.yml` which is the metadata about each *tile* and at least one `.png` file which contains the tiles. `tileinfo.yml` looks like this:
+
+```yml
+# Nethack tileset ported to the Zircon tileset format
+---
+name: Nethack                             # The name of the tileset
+size: 16                                  # The size of a tile (only square tiles are supported right now)   
+files:                                    # A list of the files in this tileset
+  - name: tiles.png                       # name of a file
+    tilesPerRow: 40                       # The number of tiles in each row of the file
+    tiles:                                # A list of **all** the tiles in this file
+      - name: Giant ant                   # The name of the tile
+        tags: [animal, ant, giant]        # Optional. All unique words in name will be saved as tags ('giant' and 'ant' in this case
+        char: a                           # Optional. If not present the first character of the name will be used
+        description: It is big.           # Optional. If not present it will be empty
+      - name: Killer bee
+```
 
 
 ## REXPaint files
