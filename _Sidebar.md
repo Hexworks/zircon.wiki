@@ -8,7 +8,7 @@
 - [Shapes](https://github.com/Hexworks/zircon/wiki/Shapes)
 - [The Component system](https://github.com/Hexworks/zircon/wiki/The-component-system)
 - [The design philosophy behind Zircon](https://github.com/Hexworks/zircon/wiki/The-design-philosophy-behind-Zircon)
-- [Release process and versioning scheme](https://github.com/Hexworks/zircon/wiki/The-release-process-and-versioning-scheme)
+- [Release process and versioning scheme](https://github.com/Hexworks/zircon/wiki/Release-process-and-versioning-scheme)
 
 ## Release notes
 - [2017.3.1](https://github.com/Hexworks/zircon/wiki/2017.3.1-RELEASE)
