@@ -8,6 +8,25 @@ Zircon handles multiple types of `Font`s. Currently there is support for *physic
 
 ### Physical fonts
 
+Physical fonts come from a `.ttf` file. If you look into [PhysicalFontResource](https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/resource/PhysicalFontResource.kt) you can see that there are some built-in `.ttf` fonts like `UBUNTU_MONO` and `ROBOTO_MONO`. There are some caveats to using them:
+- **all** built-in physical fonts come form [Google Fonts](https://fonts.google.com/) and are open source
+- **all** built-in physical fonts are *monospace* but not all of them are square fonts
+- they are also not guaranteed to be CP437 compliant
+
+You can load a physical font from a `.ttf` file by using `PhysicalFontResource.loadPhysicalFont` like this:
+
+```java
+PhysicalFontResource.loadPhysicalFont(16f, true, getClass().getResourceAsStream("/path/to/font.ttf"));
+```
+
+The first parameter is the *font size in pixels*, the second is a `Boolean` flag indicating whether you want to use *anti-alias* or not. The third one is an `InputStream` to the `.ttf` file.
+
+You can use a built-in font by using the `enum` values:
+
+```java
+PhysicalFontResource.UBUNTU_MONO.toFont(16f, true);
+```
+
 ### CP437 tilesets
 
 ### Graphic tilesets
