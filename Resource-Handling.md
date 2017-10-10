@@ -84,6 +84,32 @@ files:                                    # A list of the files in this tileset
       - name: Killer bee
 ```
 
+These are the rules you have to follow when you work with the Zircon Tileset Format (`ZTF` in short):
+
+- There **must be** a list entry for **each** `.png` file you put in your `.zip` file
+- You **must** specify the number of tiles per row for **each** `.png` file
+- There **must be** a `name` for **each** tile in a tileset file (`.png`)
+- `tags`, `char` and `description` are optional (see the example above).
+
+If the `char` is not present the first character of the name will be used.
+All unique words in `name` will be saved as lower case tags (`giant` and `ant` in `Giant ant` for example).
+Description will be empty by default.
+
+### Metadata picking strategy
+
+When Zircon tries to draw a `TextCharacter` on the screen it needs to fetch a texture for that character. In the case of Physical and CP437 fonts this is easy since there is a *1:1* mapping to each texture.
+
+In graphic tilesets however each tile has a `name` and some `tag`s so it is no longer a straightforward mapping. This is why you can set `tags` for each `TextCharacter`. They will be used as filters to figure out which tile to choose from a graphic tileset. This is how it works:
+
+- Zircon will try to fetch a texture for a `TextCharacter` based on its `char` value (eg: `x`)
+- If there are more than 1 textures it will use the `tags` from `TextCharacter` to filter for a match. **Note that** a texture is **only considered** if it has **all** the `tags` from `TextCharacter`. So for example if you `TextCharacter` has `tags` (`foo` and `bar`) and your tile has `bar` it won't be considered, but if your tile has (`foo`, `bar` and `baz`) it will be a match.
+
+If there is still *more than one option* to choose from Zircon will use the `MetadataPickingStrategy` you supplied to pick **one** tile. There are two built-in strategies, but you can write your own:
+
+- `PickFirstMetaStrategy` <-- this will pick the **first** tile from the list. Good option if you don't care or if you always want to see the same tile
+- `PickRandomMetaStrategy` <-- this will pick a random tile form the matches. Good if you want varied tiles (like walls for example)
+
+**Note that** if there is no match found for a set of `tags` Zircon will **throw an exception**!
 
 ## REXPaint files
 
