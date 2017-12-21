@@ -1,0 +1,4 @@
+- Multi-font support
+- Minor bugfixes
+- Legacy `drawOnto` removed
+- Can't add a component onto itself!
