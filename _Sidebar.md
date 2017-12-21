@@ -19,5 +19,5 @@
 - [2017.1.0](https://github.com/Hexworks/zircon/wiki/2017.1.0-RELEASE)
 
 ## BETA zone
-*[Animation support](https://github.com/Hexworks/zircon/wiki/Animation-support)*
+*[Animation support](https://github.com/Hexworks/zircon/wiki/Animation-support)
 *[The Game Component](https://github.com/Hexworks/zircon/wiki/The-Game-Component)
