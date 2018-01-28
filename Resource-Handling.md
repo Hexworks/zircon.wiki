@@ -129,7 +129,7 @@ List<Layer> layers = rex.toLayerList();
 
 Read more about `Layer`s [here](https://github.com/Hexworks/zircon/wiki/How-Layers-work).
 
-There is also a complete example which you can try out [here](https://github.com/Hexworks/zircon/blob/master/src/test/java/org/codetome/zircon/examples/RexLoaderExample.java).
+There is also a complete example which you can try out [here](https://github.com/Hexworks/zircon/blob/master/zircon.swing/src/test/java/org/codetome/zircon/examples/RexLoaderExample.java).
 
 ## Color Themes
 
