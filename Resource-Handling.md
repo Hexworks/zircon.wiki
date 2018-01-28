@@ -8,7 +8,7 @@ Zircon handles multiple types of `Font`s. Currently there is support for *physic
 
 ### Physical fonts
 
-Physical fonts come from a `.ttf` file. If you look into [PhysicalFontResource](https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/resource/PhysicalFontResource.kt) you can see that there are some built-in `.ttf` fonts like `UBUNTU_MONO` and `ROBOTO_MONO`. There are some caveats to using them:
+Physical fonts come from a `.ttf` file. If you look into [PhysicalFontResource](https://github.com/Hexworks/zircon/blob/master/zircon.core/src/main/kotlin/org/codetome/zircon/api/resource/PhysicalFontResource.kt) you can see that there are some built-in `.ttf` fonts like `UBUNTU_MONO` and `ROBOTO_MONO`. There are some caveats to using them:
 - **all** built-in physical fonts come form [Google Fonts](https://fonts.google.com/) and are open source
 - **all** built-in physical fonts are *monospace* but not all of them are square fonts
 - they are also not guaranteed to be CP437 compliant
@@ -28,7 +28,7 @@ PhysicalFontResource.UBUNTU_MONO.toFont(16f, true);
 ```
 
 ### CP437 tilesets
-CP437 tilesets come in the form of transparent `.png` files. You can peruse [CP437TilesetResource](https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/resource/CP437TilesetResource.kt) to check the details. The rules of using CP437 tilesets:
+CP437 tilesets come in the form of transparent `.png` files. You can peruse [CP437TilesetResource](https://github.com/Hexworks/zircon/blob/master/zircon.core/src/main/kotlin/org/codetome/zircon/api/resource/CP437TilesetResource.kt) to check the details. The rules of using CP437 tilesets:
 
 - Your `.png` file has to have a transparent background
 - You are free to use the built-in CP437 fonts as you see fit (they come from the [Dwarf Fortress Tileset Repository](http://dwarffortresswiki.org/Tileset_repository) and from [REXPaint](http://www.gridsagegames.com/rexpaint/)
@@ -48,7 +48,7 @@ CP437TilesetResource.loadCP437Tileset(16, 16, stream);
 
 ### Graphic tilesets
 
-[Graphic tilesets](https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/resource/GraphicTilesetResource.kt) are a bit more complex and they come with their own format (currently a `.zip` file containing your tile files and some metadata). Check how the `NETHACK` tileset example looks like [here](https://github.com/Hexworks/zircon/tree/master/src/main/resources/graphic_tilesets).
+[Graphic tilesets](https://github.com/Hexworks/zircon/blob/master/zircon.core/src/main/kotlin/org/codetome/zircon/api/resource/GraphicTilesetResource.kt) are a bit more complex and they come with their own format (currently a `.zip` file containing your tile files and some metadata). Check how the `NETHACK` tileset example looks like [here](https://github.com/Hexworks/zircon/tree/master/src/main/resources/graphic_tilesets).
 
 You can use the built-in `NETHACK` tileset like this:
 
@@ -113,7 +113,7 @@ If there is still *more than one option* to choose from Zircon will use the `Met
 
 ## REXPaint files
 
-You can load REXPaint files (`.xp`) by using [RexPaintResource](https://github.com/Hexworks/zircon/blob/master/src/main/kotlin/org/codetome/zircon/api/resource/REXPaintResource.kt).
+You can load REXPaint files (`.xp`) by using [RexPaintResource](https://github.com/Hexworks/zircon/blob/master/zircon.core/src/main/kotlin/org/codetome/zircon/api/resource/REXPaintResource.kt).
 
 Any REXPaint file is supported (even layered ones). You can load your file by calling `REXPaintResource.loadREXFile` like this:
 
