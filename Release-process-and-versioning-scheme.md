@@ -26,7 +26,7 @@ An example Jitpack dependency:
 
 ```groovy
 dependencies {
-    compile 'com.github.hexworks:zircon:2018.1.0-SNAPSHOT'
+    compile 'com.github.Hexworks:Zircon:2018.1.0-SNAPSHOT'
 }
 ```
 
