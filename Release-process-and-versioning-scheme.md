@@ -22,5 +22,11 @@ If you want to use a `SNAPSHOT` release you can use [Jitpack](https://jitpack.io
 
 Check the [GitHub releases](https://github.com/Hexworks/zircon/releases) page to see which `SNAPSHOT`s are available.
 
+An example Jitpack dependency:
 
+```groovy
+    dependencies {
+        compile 'com.github.Hexworks:zircon:2018.1.0-SNAPSHOT'
+    }
+```
 
