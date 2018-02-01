@@ -25,8 +25,8 @@ Check the [GitHub releases](https://github.com/Hexworks/zircon/releases) page to
 An example Jitpack dependency:
 
 ```groovy
-    dependencies {
-        compile 'com.github.Hexworks:zircon:2018.1.0-SNAPSHOT'
-    }
+dependencies {
+    compile 'com.github.Hexworks:zircon:2018.1.0-SNAPSHOT'
+}
 ```
 
