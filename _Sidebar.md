@@ -1,6 +1,6 @@
 ## Topics
 - [A primer on Screens](https://github.com/Hexworks/zircon/wiki/A-primer-on-Screens)
-- [How to work with TextImages](https://github.com/Hexworks/zircon/wiki/How-to-work-with-TextImages)
+- [How to work with TileGraphics](https://github.com/Hexworks/zircon/wiki/How-to-work-with-TileGraphics)
 - [How Layers work](https://github.com/Hexworks/zircon/wiki/How-Layers-work)
 - [Input handling](https://github.com/Hexworks/zircon/wiki/Input-handling)
 - [Working with ColorThemes](https://github.com/Hexworks/zircon/wiki/Working-with-ColorThemes)
