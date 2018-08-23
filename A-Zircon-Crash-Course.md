@@ -39,7 +39,7 @@ kind of [Drawable]s and [DrawSurface]s do we have.
 
 ## Tiles and TileGraphics
 
-[Tile]s are a kind of [Drawable] which only take a single [Position]. For example [CharacterTile] can be used to
+[Tile]s are a kind of [Drawable] which only occupy a single [Position]. For example a [CharacterTile] can be used to
 draw an actual character (like `x`) onto a [DrawSurface]. This operation is so common that it is included in
 the actual code of [DrawSurface]:
 
@@ -376,6 +376,7 @@ take a look around the Wiki.
 [ANSITileColor]:https://github.com/Hexworks/zircon/blob/master/zircon.core/src/main/kotlin/org/hexworks/zircon/api/color/ANSITileColor.kt
 [Boundable]:https://github.com/Hexworks/zircon/blob/master/zircon.core/src/main/kotlin/org/hexworks/zircon/api/behavior/Boundable.kt
 [Button]:https://github.com/Hexworks/zircon/blob/master/zircon.core/src/main/kotlin/org/hexworks/zircon/api/component/Button.kt
+[CharacterTile]:https://github.com/Hexworks/zircon/blob/master/zircon.core/src/main/kotlin/org/hexworks/zircon/api/data/CharacterTile.kt
 [ColorTheme]:https://github.com/Hexworks/zircon/blob/master/zircon.core/src/main/kotlin/org/hexworks/zircon/api/component/ColorTheme.kt
 [Clearable]:https://github.com/Hexworks/zircon/blob/master/zircon.core/src/main/kotlin/org/hexworks/zircon/api/behavior/Clearable.kt
 [Component]:https://github.com/Hexworks/zircon/blob/master/zircon.core/src/main/kotlin/org/hexworks/zircon/api/component/Component.kt
