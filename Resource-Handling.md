@@ -1,46 +1,44 @@
-A *resource* in Zircon terms is an asset which comes from an external source (an `.xp` file, a `.ttf` file, etc). Zircon handles several types of *resources*, you can check the `resource` package [here](https://github.com/Hexworks/zircon/tree/master/src/main/kotlin/org/codetome/zircon/api/resource) if you want to see details.
+A *resource* in Zircon is an asset which comes from an external source (an `.xp` file for example).
+Zircon handles several types of *resources*, you can check the `resource` package 
+[here](https://github.com/Hexworks/zircon/tree/master/src/main/kotlin/org/codetome/zircon/api/resource) if you want to see details.
 
-A `*Resource` is usually an `enum` and comes with some `static` methods which help you load the given resource by hand. Most of them have `enum` values which will give you some built-in resources (like CP437 tilesets). See more details below.
+A `*Resource` usually has a helper class and comes with some `static` methods which help you load the given resource by hand.
+ Most of them have `enum` values which will give you some built-in resources (like CP437 tilesets). See more details below.
 
-## Fonts
+## Tilesets
 
-Zircon handles multiple types of `Font`s. Currently there is support for *physical fonts* (in the form of `.ttf` files), graphic tilesets and CP437 tilesets.
-
-### Physical fonts
-
-Physical fonts come from a `.ttf` file. If you look into [PhysicalFontResource](https://github.com/Hexworks/zircon/blob/master/zircon.jvm/src/main/kotlin/org/codetome/zircon/api/resource/PhysicalFontResource.kt) you can see that there are some built-in `.ttf` fonts like `UBUNTU_MONO` and `ROBOTO_MONO`. There are some caveats to using them:
-- **all** built-in physical fonts come form [Google Fonts](https://fonts.google.com/) and are open source
-- **all** built-in physical fonts are *monospace* but not all of them are square fonts
-- they are also not guaranteed to be CP437 compliant
-
-You can load a physical font from a `.ttf` file by using `PhysicalFontResource.loadPhysicalFont` like this:
-
-```java
-PhysicalFontResource.loadPhysicalFont(16f, true, getClass().getResourceAsStream("/path/to/font.ttf"));
-```
-
-The first parameter is the *font size in pixels*, the second is a `Boolean` flag indicating whether you want to use *anti-alias* or not. The third one is an `InputStream` to the `.ttf` file.
-
-You can use a built-in font by using the `enum` values:
-
-```java
-PhysicalFontResource.UBUNTU_MONO.toFont(16f, true);
-```
+Zircon handles multiple types of tilesets. Currently there is support for graphic tilesets and CP437 tilesets.
 
 ### CP437 tilesets
-CP437 tilesets come in the form of transparent `.png` files. You can peruse [CP437TilesetResource](https://github.com/Hexworks/zircon/blob/master/zircon.jvm/src/main/kotlin/org/codetome/zircon/api/resource/CP437TilesetResource.kt) to check the details. The rules of using CP437 tilesets:
+CP437 tilesets come in the form of transparent `.png` files. You can peruse
+[CP437TilesetResource](https://github.com/Hexworks/zircon/blob/master/zircon.jvm/src/main/kotlin/org/codetome/zircon/api/resource/CP437TilesetResource.kt)
+to check the details. The rules of using CP437 tilesets:
 
 - Your `.png` file has to have a transparent background
-- You are free to use the built-in CP437 fonts as you see fit (they come from the [Dwarf Fortress Tileset Repository](http://dwarffortresswiki.org/Tileset_repository) and from [REXPaint](http://www.gridsagegames.com/rexpaint/)
-- Your `.png` file must be a sprite of 16x16 character images depicting all CP437 tiles
+- You are free to use the built-in CP437 fonts as you see fit (they come from the 
+[Dwarf Fortress Tileset Repository](http://dwarffortresswiki.org/Tileset_repository) and from 
+[REXPaint](http://www.gridsagegames.com/rexpaint/)
+- Your `.png` file must be a sprite composed of 16x16 character images depicting all CP437 tiles
 
-You can use the built in CP437 tilesets by using the `enum` values:
+You can use the built in CP437 tilesets by using the helper class:
 
 ```java
-CP437TilesetResource.WANDERLUST_16X16.toFont();
+import org.hexworks.zircon.api.CP437TilesetResources;
+import org.hexworks.zircon.api.resource.CP437TilesetResource;
+
+public class UsingCP437Tilesets {
+
+    public static void main(String[] args) {
+
+        CP437TilesetResource tileset = CP437TilesetResources.rogueYun16x16();
+
+    }
+}
+
 ```
 
-Loading your own `Font` is also simple, you just have to provide a `width`, a `height`, and an `InputStream` which points to your file:
+Loading your own `TilesetResource` is also simple, you just have to provide a `width`, a `height`, and an 
+`InputStream` which points to your file:
 
 ```java
 CP437TilesetResource.loadCP437Tileset(16, 16, stream);
