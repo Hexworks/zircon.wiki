@@ -122,7 +122,7 @@ following jobs:
 - [Styleable]: Lets you get and set a [StyleSet] for this graphic. More on this later.
 - [TilesetOverride]: Lets you use a custom tileset for this graphic. More on this later.
 
-> This makes bot the development and use of Zircon much easier, since these *behaviors* can be combined in any way
+> This makes both the development and use of Zircon much easier, since these *behaviors* can be combined in any way
 to get different results but the terms used will stay the same throughout the system.
 > This also makes the code more testable since there is (usually) only one implementation for each *behavior* which
 is used by all components.
