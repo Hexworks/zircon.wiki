@@ -1,9 +1,7 @@
-## How Zircon works
-
 This document is a Crash Course to get you familiar with the concepts which are essential if you
 want to work with Zircon.
 
-### Drawables and DrawSurfaces
+## Drawables and DrawSurfaces
 
 Zircon is all about drawing stuff on the screen so it is not a surprise that the two core interfaces
 in Zircon are [Drawable] and [DrawSurface].
@@ -39,7 +37,7 @@ interface Position : Comparable<Position> {
 Now, that we cleaned up how do we draw [Drawable]s onto [DrawSurfaces] at given [Position]s, let's take a look at what
 kind of [Drawables] and [DrawSurfaces] do we have.
 
-### Tiles and TileGraphics
+## Tiles and TileGraphics
 
 [Tile]s are a kind of [Drawable] which only take a single [Position]. For example [CharacterTile] can be used to
 draw an actual character (like `x`) onto a [DrawSurface]. This operation is so common that it is included in
@@ -176,7 +174,7 @@ So what happens here? Let's see:
 
 Now we have a [TileGraphic] but what is all that stuff about colors, styles and modifiers?
 
-### Colors, StyleSets, Modifiers
+## Colors, StyleSets, Modifiers
 
 Objects like [Tile]s or [TileGraphic]s can have foreground and background colors. You can either use the [ANSITileColor]
 `enum` to pick a pre-defined [TileColor] or you can create a new one by using [TileColors]. This class
@@ -195,7 +193,7 @@ which holds fore/background colors and modifiers.
 Now that we got the basics out of the way, let's see how we can put some *actual* stuff on the screen.
 
 
-### Applications, AppConfigs and TileGrids
+## Applications, AppConfigs and TileGrids
 
 For drawing things on your screen Zircon has the [TileGrid]. This provides you with a surface on which 
 you can draw [Tile]s, [TileGraphic]s and basically anything which is [Drawable]:
@@ -243,7 +241,7 @@ delegated to an object which implements [Layerable] only.
 You can peruse these [here](https://github.com/Hexworks/zircon/tree/master/zircon.core/src/main/kotlin/org/hexworks/zircon/api/behavior).
 In this sense you can consider a [TileGrid] as a [Facade](https://en.wikipedia.org/wiki/Facade_pattern).
 
-#### Creating a TileGrid
+### Creating a TileGrid
 
 This is all very nice, but how do I create a [TileGrid]? How come it is drawn on my screen without me needing to
 do anything? That's because an [Application] takes care of all that for you:
@@ -311,7 +309,7 @@ interface Application {
 Now we have come full circle: we have a [TileGrid] and it is displayed on the screen. What else is there which is
 essential for doing actual work with Zircon?
 
-### Layers
+## Layers
 
 A [Layer] is a specialized [TileGraphic] which can be drawn upon a [Layerable] object (a [TileGrid] for example).
 A [Layer] differs from a [TileGraphic] in the way it is handled.
@@ -325,7 +323,7 @@ you take a look at a piece of paper and copy its contents onto another piece of 
 
 > Zircon supports transparency, so this analogy is rather apt here.∑
 
-### Screens
+## Screens
 
 [Screen]s are in-memory [TileGrid]s. They have an internal representation of a grid and support all
 functionality which is provided by one. They wrap your actual [TileGrid] and come with a `display` function which
