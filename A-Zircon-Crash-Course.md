@@ -228,7 +228,7 @@ Again, we have a very simple `interface` and a bunch of *behavior*s which make a
   
 As you can see [TileGrid] is very similar to [TileGraphic] but there is a *very* important difference: what you `draw`,
 `set` or `put` on a [TileGrid] is immediately visible on your screen. That's why a [TileGrid] is not a [Drawable]. It
-is the end of the line, where all [Drawables] go to become visible on your screen.
+is the end of the line, where all [Drawable] go to become visible on your screen.
 
 It also comes with functionality which you can use to interact with the underlying GUI system. You needn't worry about
 how the actual GUI system works, the [TileGrid]s job is to abstract all that away and give you a clean interface.  
