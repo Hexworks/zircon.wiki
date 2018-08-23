@@ -1,10 +1,3 @@
-<<<<<<< HEAD
-A [Screen] is an in-memory representation of a [TileGrid] where you can perform all operations which are supported
-by one. The main difference is that any change you make on a [Screen] will be done in a back-buffer and
-you can make them visible to a [Terminal] by using the `display` method.
-
-Any number of [Screen]s can be attached to a single [Terminal] by using `TerminalBuilder.createScreenFor` like this:
-=======
 [Screen]s are in-memory [TileGrid]s. They have an internal representation of a grid and support all
 functionality which is provided by one. They wrap your actual [TileGrid] and come with a `display` function which
 makes their contents visible.
@@ -15,7 +8,6 @@ in your app and you can switch between them simultaneously by using the `display
 [Model-View-Controller](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) pattern.
  
 [Screen]s also let you use [Component]s like [Button]s and [Panel]s. Let's see how can we use [Screen]s.
->>>>>>> Add documentation improvements
 
 ```java
 import org.hexworks.zircon.api.AppConfigs;
