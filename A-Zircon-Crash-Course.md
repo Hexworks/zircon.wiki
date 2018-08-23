@@ -20,7 +20,7 @@ interface DrawSurface {
 }
 ```
 
-There are some new concepts in the above example: [Drawable] and [Position].
+There are some new concepts in the above example: [Drawable] and [Position] .
 
 [Drawable] is *something* which you can draw onto a [DrawSurface]. For example when you are writing a letter to
 someone you are writing *letters* onto a *piece of paper*. 
