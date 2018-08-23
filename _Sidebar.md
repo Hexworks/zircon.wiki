@@ -1,3 +1,5 @@
+## Start here
+- [A Zircon Crash Course](https://github.com/Hexworks/zircon/wiki/A-Zircon-Crash-Course)
 ## Topics
 - [A primer on Screens](https://github.com/Hexworks/zircon/wiki/A-primer-on-Screens)
 - [How to work with TileGraphics](https://github.com/Hexworks/zircon/wiki/How-to-work-with-TileGraphics)
