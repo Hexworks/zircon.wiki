@@ -34,8 +34,8 @@ interface Position : Comparable<Position> {
 }
 ```
 
-Now, that we cleaned up how do we draw [Drawable]s onto [DrawSurfaces] at given [Position]s, let's take a look at what
-kind of [Drawables] and [DrawSurfaces] do we have.
+Now, that we cleaned up how do we draw [Drawable]s onto [DrawSurface]s at given [Position]s, let's take a look at what
+kind of [Drawable]s and [DrawSurface]s do we have.
 
 ## Tiles and TileGraphics
 
