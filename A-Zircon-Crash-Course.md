@@ -321,7 +321,7 @@ you take a look at a piece of paper and copy its contents onto another piece of 
 
 [Layer]s and [Layerable]s are like putting multiple transparent sheets over an [overhead projector](https://en.wikipedia.org/wiki/Overhead_projector).
 
-> Zircon supports transparency, so this analogy is rather apt here.∑
+> Zircon supports transparency, so this analogy is rather apt here.
 
 ## Screens
 
